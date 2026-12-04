@@ -68,12 +68,12 @@ Plataforma de gestão e acompanhamento patrimonial, com foco em organização e 
 <tr>
 <td width="50%" valign="top">
 
-### Vyzor
-Automação e centralização de dados empresariais com IA, reduzindo tarefas manuais e o tempo de acesso à informação.
+### Nexus · Cota em 60s
+Projeto do Hacklab Glina 2026 que simula a compra e o resgate de cotas tokenizadas via Pix, com comprovante verificável na Base Sepolia.
 
-<sub>`Python` `IA` `Dados`</sub>
+<sub>`React` `TypeScript` `Solidity` `Pix`</sub>
 
-[**Código →**](https://github.com/miguelsenai2024/Vyzor)
+[**Demo →**](https://cota-em-60s.vercel.app/) · [**Código →**](https://github.com/miguelsenai2024/Hackathon) · [**Pitch →**](https://youtu.be/mzi2dn5prMA)
 
 </td>
 <td width="50%" valign="top">
