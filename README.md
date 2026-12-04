@@ -68,8 +68,8 @@ Plataforma de gestão e acompanhamento patrimonial, com foco em organização e 
 <tr>
 <td width="50%" valign="top">
 
-### Nexus · Cota em 60s
-Projeto do Hacklab Glina 2026 que simula a compra e o resgate de cotas tokenizadas via Pix, com comprovante verificável na Base Sepolia.
+### Hackathon Hacklab Glina 2026 · Nexus — Cota em 60s
+Projeto que simula a compra e o resgate de cotas tokenizadas via Pix, com comprovante verificável na Base Sepolia.
 
 <sub>`React` `TypeScript` `Solidity` `Pix`</sub>
 
