@@ -10,9 +10,9 @@
 
 <br/>
 
-<a href="https://curriculo-ten-hazel.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0D1117?style=flat-square&logo=vercel&logoColor=A855F7" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/miguel-o-07203b3b1"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=A855F7" alt="LinkedIn" /></a>
-<a href="mailto:oliveiramiguel1003@gmail.com"><img src="https://img.shields.io/badge/E--mail-0D1117?style=flat-square&logo=gmail&logoColor=A855F7" alt="E-mail" /></a>
+<a href="https://curriculo-ten-hazel.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0D1117?style=flat-square&logo=vercel&logoColor=6CB6F5" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/miguel-o-07203b3b1"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=6CB6F5" alt="LinkedIn" /></a>
+<a href="mailto:oliveiramiguel1003@gmail.com"><img src="https://img.shields.io/badge/E--mail-0D1117?style=flat-square&logo=gmail&logoColor=6CB6F5" alt="E-mail" /></a>
 
 </div>
 
@@ -34,9 +34,9 @@ Construo aplicações web completas, do banco de dados à interface, com foco em
 | :-- | :-- |
 | **Linguagens** | Python · JavaScript · TypeScript · C# · SQL |
 | **Front-end** | HTML · CSS · React · Vue |
-| **Back-end & Dados** | APIs REST · MySQL · Supabase |
+| **Back-end & Dados** | FastAPI · APIs REST · PostgreSQL · MySQL · Supabase |
 | **IA & Automação** | n8n · Gemini · Groq |
-| **Ferramentas & Deploy** | Git · GitHub Actions · Vercel · AWS · Linux |
+| **Ferramentas & Deploy** | Git · GitHub Actions · Docker · Vercel · AWS · Linux |
 
 <br/>
 
@@ -61,7 +61,7 @@ Plataforma de gestão e acompanhamento patrimonial, com foco em organização e 
 
 <sub>`Finanças` `Dados` `Web`</sub>
 
-[**Acessar →**](https://www.gsplan.company/)
+[**Acessar →**](https://gsplan.com.br/)
 
 </td>
 </tr>
@@ -87,6 +87,18 @@ Mini App para Telegram com validação de identidade, captura de leads e fluxos 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### LinkAtletas
+Plataforma web e mobile que conecta atletas a treinadores, do vínculo à prescrição e ao acompanhamento dos treinos. Projeto em equipe no SENAI.
+
+<sub>`React` `TypeScript` `Fastify` `PostgreSQL`</sub>
+
+[**Acessar →**](https://link-atletas.vercel.app) · [**Código →**](https://github.com/DaviSouza78/LinkAtletas)
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -95,6 +107,7 @@ Mini App para Telegram com validação de identidade, captura de leads e fluxos 
 
 | Projeto | Descrição | Link |
 | :-- | :-- | :-- |
+| **Vyzor** | Backend multi-tenant para gestão de dados, indicadores e automação de processos | [Código](https://github.com/miguelsenai2024/Vyzor) |
 | **ScopeMaster** | Gestão de requisitos, propostas e escopo | [Acessar](https://scope-master-alpha.vercel.app/) |
 | **ReAlimenta** | Conecta doadores a ONGs para reduzir o desperdício de alimentos | [Código](https://github.com/miguelsenai2024/ReAlimenta-Public) |
 | **GitAutomatico** | Utilitário desktop que automatiza o fluxo de trabalho com Git | [Código](https://github.com/miguelsenai2024/GitAutomatico) |
@@ -107,8 +120,10 @@ Mini App para Telegram com validação de identidade, captura de leads e fluxos 
 ## Atividade
 
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=miguelsenai2024&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=C084FC&text_color=C9D1D9&include_all_commits=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelsenai2024&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9&langs_count=6&locale=pt-br" alt="Linguagens mais usadas" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miguelsenai2024/Miguelsenai2024/gh-pages/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/miguelsenai2024/Miguelsenai2024/gh-pages/github-contribution-grid-snake.svg" width="100%" alt="Animação das contribuições no GitHub" />
+</picture>
 </div>
 
 <br/>
@@ -117,7 +132,7 @@ Mini App para Telegram com validação de identidade, captura de leads e fluxos 
 
 Aberto a oportunidades, projetos e boas conversas sobre produto, backend e IA.
 
-<a href="mailto:oliveiramiguel1003@gmail.com"><img src="https://img.shields.io/badge/E--mail-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://www.linkedin.com/in/miguel-o-07203b3b1"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://curriculo-ten-hazel.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
-<a href="https://www.instagram.com/miguel_oliveira_dev"><img src="https://img.shields.io/badge/Instagram-7C3AED?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:oliveiramiguel1003@gmail.com"><img src="https://img.shields.io/badge/E--mail-0C1E3C?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://www.linkedin.com/in/miguel-o-07203b3b1"><img src="https://img.shields.io/badge/LinkedIn-0C1E3C?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://curriculo-ten-hazel.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0C1E3C?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+<a href="https://www.instagram.com/miguel_oliveira_dev"><img src="https://img.shields.io/badge/Instagram-0C1E3C?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
